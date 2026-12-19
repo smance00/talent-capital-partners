@@ -5,3 +5,5 @@
 .newsletter-embed{min-width:0;max-width:480px;width:100%;margin-inline:auto}.newsletter-embed iframe{display:block;border:1px solid #d0d8ce;border-radius:12px;background:#fff;width:100%;max-width:480px;height:320px}.newsletter-embed .notice{margin:12px 0 0;text-align:center}.newsletter-embed a{text-underline-offset:3px}
 
 .homepage-events svg{width:100%;height:auto;display:block;border-radius:15px}.homepage-events>div{min-width:0}
+
+.homepage-events .social-cover{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:15px}
